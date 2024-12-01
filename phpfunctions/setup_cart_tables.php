@@ -102,3 +102,4 @@ if ($users_result->num_rows > 0) {
 echo "<p>Setup complete! <a href='ecomart.php'>Go to EcoMart</a></p>";
 ?>
 Update on 2024-11-10 22:37:10
+Update on 2024-12-01 23:47:20
