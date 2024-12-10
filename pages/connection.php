@@ -12,3 +12,4 @@ $conn = new mysqli($servername, $username, $password, $dbname);
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }Update on 2024-12-06 10:03:59
+Update on 2024-12-11 07:46:17
