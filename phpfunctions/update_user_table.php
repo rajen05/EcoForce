@@ -52,3 +52,4 @@ if ($users_result->num_rows > 0) {
 echo "<p>User table update complete! <a href='../pages/login.php'>Go to Login</a></p>";
 ?>
 Update on 2024-12-06 15:49:38
+Update on 2024-12-22 01:56:29
