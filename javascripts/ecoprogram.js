@@ -64,3 +64,4 @@ function openProgramDetails(name, date, location, rewards, description) {
 
 // Initialize cart count
 updateCartCount();
+Update on 2024-12-23 22:34:33
