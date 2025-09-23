@@ -1,0 +1,465 @@
+/* Eco-Pickup Styles */
+:root {
+    --primary-green: #14ff72;
+    --secondary-green: #0ce665;
+    --light-green: rgba(20, 255, 114, 0.1);
+    --dark-green: #0b9e4a;
+    --dark-bg: #121212;
+    --dark-card: #222;
+    --dark-element: #333;
+    --dark-border: #444;
+    --text-light: #fff;
+    --text-muted: #ccc;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    font-family: Arial, sans-serif;
+}
+
+.pickup-hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: #333;
+    color: white;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border-top: 1px solid rgba(20, 255, 114, 0.2);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.pickup-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-green);
+}
+
+.pickup-hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Filter Section */
+.filter-section {
+    background: var(--dark-card);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-end;
+    border-top: 1px solid rgba(20, 255, 114, 0.2);
+}
+
+.filter-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.filter-group input,
+.filter-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: var(--dark-element);
+    color: var(--text-light);
+    transition: border-color 0.3s ease;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 2px rgba(20, 255, 114, 0.2);
+}
+
+.clear-filters-btn {
+    background: var(--dark-element);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+}
+
+.clear-filters-btn:hover {
+    background: #444;
+    color: var(--primary-green);
+}
+
+/* Pickups List */
+.pickups-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.pickup-card {
+    background: var(--dark-card);
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    border-top: 1px solid rgba(20, 255, 114, 0.2);
+}
+
+.pickup-card:hover {
+    transform: translateY(-5px);
+}
+
+.pickup-status {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.status-upcoming {
+    background-color: rgba(20, 255, 114, 0.2);
+    color: var(--primary-green);
+}
+
+.status-completed {
+    background-color: rgba(0, 100, 255, 0.2);
+    color: #0088ff;
+}
+
+.status-cancelled {
+    background-color: rgba(255, 50, 50, 0.2);
+    color: #ff5050;
+}
+
+.pickup-date {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+}
+
+.pickup-date i {
+    margin-right: 10px;
+    color: var(--primary-green);
+}
+
+.pickup-location {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--text-light);
+}
+
+.pickup-details {
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.pickup-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+}
+
+.info-icon {
+    width: 30px;
+    height: 30px;
+    background-color: var(--light-green);
+    color: var(--primary-green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.info-text {
+    color: var(--text-muted);
+}
+
+.pickup-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.join-btn {
+    background-color: var(--primary-green);
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.join-btn:hover {
+    background-color: var(--secondary-green);
+    transform: translateY(-2px);
+}
+
+.join-btn:disabled {
+    background-color: #444;
+    color: #888;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.share-btn {
+    background-color: var(--dark-element);
+    color: var(--text-muted);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.share-btn:hover {
+    background-color: #444;
+    color: var(--primary-green);
+}
+
+/* Participants */
+.participants {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--dark-border);
+}
+
+.participants-title {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.participants-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.participant {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--primary-green);
+    transition: transform 0.2s ease;
+}
+
+.participant:hover {
+    transform: scale(1.1);
+}
+
+.participant img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.more-participants {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--dark-element);
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: var(--dark-card);
+    width: 90%;
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.5rem;
+    color: var(--text-muted);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+    color: var(--primary-green);
+}
+
+.modal-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--primary-green);
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    background-color: var(--dark-element);
+    color: var(--text-light);
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 2px rgba(20, 255, 114, 0.2);
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: var(--primary-green);
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: var(--secondary-green);
+    transform: translateY(-2px);
+}
+
+/* No pickups message */
+.no-pickups {
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--dark-card);
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.no-pickups i {
+    font-size: 3rem;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+.no-pickups h2 {
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+.no-pickups p {
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .pickup-hero {
+        padding: 30px 15px;
+    }
+    
+    .pickup-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .filter-section {
+        padding: 15px;
+    }
+    
+    .filter-group {
+        min-width: 100%;
+    }
+    
+    .pickups-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+        width: 95%;
+        padding: 20px;
+        margin: 50px auto;
+    }
+}

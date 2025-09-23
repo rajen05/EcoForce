@@ -1,0 +1,67 @@
+/* Dropdown menu dark theme fix - only use !important where necessary */
+.dropdown-content {
+    background-color: #333 !important;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown-content a {
+    color: #fff !important;
+}
+
+.dropdown-content a:hover {
+    background-color: #444 !important;
+    color: #00e676 !important;
+}
+
+/* Profile dropdown specific styles */
+.profile-dropdown-content {
+    background-color: #333 !important;
+}
+
+.profile-dropdown-content a {
+    color: #fff !important;
+}
+
+.profile-dropdown-content a:hover {
+    background-color: #444 !important;
+    color: #00e676 !important;
+}
+
+/* Mobile dropdown adjustments */
+@media screen and (max-width: 768px) {
+    .dropdown-content {
+        background-color: #252525 !important;
+        position: static !important;
+        width: 100% !important;
+        display: none;
+        transform: none !important;
+        opacity: 1 !important;
+        transition: none !important;
+    }
+    
+    .dropdown-content a {
+        color: #fff !important;
+        padding: 10px 20px !important;
+        text-align: center !important;
+    }
+    
+    .dropdown-content a:hover {
+        background-color: #444 !important;
+        color: #00e676 !important;
+    }
+    
+    /* Override hover behavior for mobile */
+    .dropdown:hover .dropdown-content {
+        display: none;
+    }
+    
+    /* Make dropdown toggles more visible as clickable elements */
+    .nav-items a.features-menu, 
+    .nav-items .user-profile {
+        position: relative;
+        display: block;
+        width: 100%;
+        text-align: center;
+        cursor: pointer;
+    }
+}

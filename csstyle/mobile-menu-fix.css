@@ -1,0 +1,41 @@
+/* Mobile menu fix - ensures menu is hidden by default on mobile */
+@media screen and (max-width: 768px) {
+    /* Hide mobile menu by default */
+    .nav-items {
+        display: none !important; /* Completely hide the menu by default */
+        position: fixed;
+        top: 0;
+        right: 0;
+        background: rgba(33, 33, 33, 0.95);
+        backdrop-filter: blur(10px);
+        width: 300px;
+        height: 100vh;
+        flex-direction: column;
+        padding: 80px 20px 40px;
+        transition: 0.4s ease-in-out;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+        z-index: 1001;
+    }
+
+    /* Only show when active class is applied */
+    .nav-items.active {
+        display: flex !important; /* Show menu when active */
+        animation: slideIn 0.4s forwards;
+    }
+    
+    @keyframes slideIn {
+        from {
+            right: -100%;
+        }
+        to {
+            right: 0;
+        }
+    }
+}
+
+/* For very small screens */
+@media screen and (max-width: 480px) {
+    .nav-items {
+        width: 100%;
+    }
+}

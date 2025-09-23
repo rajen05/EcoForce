@@ -1,0 +1,36 @@
+<?php
+// Include necessary files
+require_once '../pages/connection.php';
+require_once '../pages/session_manager.php';
+
+// Start error reporting for debugging
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
+
+// Check if user is logged in
+if (!isLoggedIn()) {
+    echo json_encode([
+        'status' => 'error',
+        'message' => 'User is not logged in',
+        'is_admin' => false
+    ]);
+    exit;
+}
+
+// Get user information
+$user_id = getCurrentUserId();
+$user_data = getCurrentUserData();
+
+// Check if user is an admin
+$is_admin = isAdmin();
+
+// Return the result
+echo json_encode([
+    'status' => 'success',
+    'user_id' => $user_id,
+    'username' => $user_data['username'],
+    'role' => isset($user_data['role']) ? $user_data['role'] : 'unknown',
+    'is_admin' => $is_admin
+]);
+?>

@@ -1,0 +1,15 @@
+// Handle join button click
+document.querySelector('.join-btn').addEventListener('click', () => {
+    // You can replace this with actual registration logic
+    alert('Thank you for your interest in joining ECO-FORCES! Registration feature coming soon.');
+});
+
+// Add smooth scrolling for better user experience
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
